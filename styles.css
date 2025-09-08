@@ -67,7 +67,7 @@ img {
 }
 
 .main-nav a:hover, .main-nav a.active {
-    column: pink;
+    color: pink;
 }
 
 .menu {
@@ -215,29 +215,32 @@ hr {
   align-items: center;
   display: flex;
   flex-direction: column;
-  justify-content:flex-end; 
+  justify-content: space-around; 
+  font-size: 20px;
 }
 
 .social-links a {
-  margin: 0 5px;
-  font-size: 20px;
-  
+  margin: 0 5px;  
+}
+
+.copy-r  {
+  margin-top: 20px;
 }
 
 .fa-square-facebook {
-  font-size: 30px;
+  font-size: 50px;
 }
 
 .fa-instagram {
-  font-size: 30px;
+  font-size: 50px;
 }
 
 .fa-twitter {
-  font-size: 30px;
+  font-size: 50px;
 }
 
 .fa-linkedin {
-  font-size: 30px;
+  font-size: 50px;
 }
 
 @media (min-width: 768px) {
@@ -328,6 +331,8 @@ hr {
     left: 40%;
     display: flex;
     justify-content: flex-end;
-    align-content: center;
+    /* align-content: center; */
   }
+
+
 }
